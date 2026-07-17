@@ -1,4 +1,4 @@
-# 100 Free Midjourney Prompts for T-Shirt Design (POD) [2026]
+# 100 Free Midjourney Prompts for T-Shirt Design (POD) 2026
 
 Welcome to the most practical collection of 100 Free Midjourney Prompts for T-Shirt Design. If you are building a print-on-demand business, you know that finding the right AI t-shirt prompts can save hours of trial and error. This guide is built for Etsy sellers, Merch by Amazon creators, Redbubble designers, and KDP publishers who want clean, commercial-ready graphics.
 
@@ -6,7 +6,7 @@ Before we get to the prompts, I want to mention a resource that saves me hours e
 
 Let us get straight to the designs.
 
-## Why Midjourney Works for POD
+## Why Midjourney Works for Print on Demand
 
 Midjourney remains the top choice for POD prompts because of its superior composition, texture rendering, and typography handling. Unlike basic generators, it understands specific artistic styles, from vintage t-shirt design aesthetics to clean vector art. For a print-on-demand business, this means fewer edits in external software and higher quality prints straight out of the generator.
 
@@ -23,7 +23,7 @@ To get the best results from these free Midjourney prompts, you need to understa
 | `--seed` | Seed number. Repeats a specific style. | Use the same seed to keep a consistent series. |
 | Upscale | Increases resolution. | Always upscale 4x before removing backgrounds. |
 
-## 100 Free Midjourney Prompts
+## 100 Free Midjourney Prompts for T-shirt Designs
 
 ### Section 1: Vintage and Retro Prompts
 ```text
